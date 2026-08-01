@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DashboardPage</class>
+ <widget class="QWidget" name="DashboardPage">
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="leftMargin"><number>26</number></property>
+   <property name="topMargin"><number>22</number></property>
+   <property name="rightMargin"><number>26</number></property>
+   <property name="bottomMargin"><number>22</number></property>
+   <property name="spacing"><number>16</number></property>
+   <item>
+    <layout class="QHBoxLayout" name="pageHeaderLayout">
+     <item><layout class="QVBoxLayout"><item><widget class="QLabel" name="lblPageTitle"><property name="text"><string>Resumen general</string></property><property name="font"><font><pointsize>18</pointsize><bold>true</bold></font></property></widget></item><item><widget class="QLabel" name="lblPageSubtitle"><property name="text"><string>Estado actual de las garantías registradas</string></property></widget></item></layout></item>
+     <item><spacer name="pageHeaderSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+     <item><widget class="QPushButton" name="btnDashboardActualizar"><property name="text"><string>↻ Actualizar</string></property></widget></item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="metricsLayout">
+     <property name="spacing"><number>12</number></property>
+     <item><widget class="QFrame" name="cardTotal"><layout class="QVBoxLayout"><item><widget class="QLabel" name="lblMetricTotal"><property name="text"><string>TOTAL RMA</string></property></widget></item><item><widget class="QLabel" name="lblTotalValor"><property name="text"><string>0</string></property><property name="font"><font><pointsize>26</pointsize><bold>true</bold></font></property></widget></item><item><widget class="QLabel" name="lblTotalHint"><property name="text"><string>Todos los registros</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardAbiertos"><layout class="QVBoxLayout"><item><widget class="QLabel" name="lblMetricAbiertos"><property name="text"><string>ABIERTOS</string></property></widget></item><item><widget class="QLabel" name="lblAbiertosValor"><property name="text"><string>0</string></property><property name="font"><font><pointsize>26</pointsize><bold>true</bold></font></property></widget></item><item><widget class="QLabel" name="lblAbiertosHint"><property name="text"><string>En proceso actual</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardDiagnostico"><layout class="QVBoxLayout"><item><widget class="QLabel" name="lblMetricDiagnostico"><property name="text"><string>DIAGNÓSTICO</string></property></widget></item><item><widget class="QLabel" name="lblDiagnosticoValor"><property name="text"><string>0</string></property><property name="font"><font><pointsize>26</pointsize><bold>true</bold></font></property></widget></item><item><widget class="QLabel" name="lblDiagnosticoHint"><property name="text"><string>Pendientes de revisión</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardEntrega"><layout class="QVBoxLayout"><item><widget class="QLabel" name="lblMetricEntrega"><property name="text"><string>LISTOS</string></property></widget></item><item><widget class="QLabel" name="lblEntregaValor"><property name="text"><string>0</string></property><property name="font"><font><pointsize>26</pointsize><bold>true</bold></font></property></widget></item><item><widget class="QLabel" name="lblEntregaHint"><property name="text"><string>Para entregar al cliente</string></property></widget></item></layout></widget></item>
+     <item><widget class="QFrame" name="cardVencidos"><layout class="QVBoxLayout"><item><widget class="QLabel" name="lblMetricVencidos"><property name="text"><string>VENCIDOS</string></property></widget></item><item><widget class="QLabel" name="lblVencidosValor"><property name="text"><string>0</string></property><property name="font"><font><pointsize>26</pointsize><bold>true</bold></font></property></widget></item><item><widget class="QLabel" name="lblVencidosHint"><property name="text"><string>Requieren atención</string></property></widget></item></layout></widget></item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="middleLayout">
+     <property name="stretch"><string>2,1</string></property>
+     <item>
+      <widget class="QFrame" name="frameActividad">
+       <layout class="QVBoxLayout">
+        <item><widget class="QLabel" name="lblActividad"><property name="text"><string>Actividad reciente</string></property><property name="font"><font><pointsize>14</pointsize><bold>true</bold></font></property></widget></item>
+        <item><widget class="QTableWidget" name="tableUltimosRMA"><property name="alternatingRowColors"><bool>true</bool></property><property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property><column><property name="text"><string>Código</string></property></column><column><property name="text"><string>Fecha</string></property></column><column><property name="text"><string>Cliente</string></property></column><column><property name="text"><string>Equipo</string></property></column><column><property name="text"><string>Estado</string></property></column><column><property name="text"><string>Técnico</string></property></column></widget></item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="rightColumn">
+       <item><widget class="QFrame" name="frameAlertas"><layout class="QVBoxLayout"><item><widget class="QLabel" name="lblAlertas"><property name="text"><string>Alertas importantes</string></property><property name="font"><font><pointsize>14</pointsize><bold>true</bold></font></property></widget></item><item><widget class="QListWidget" name="listAlertas"/></item></layout></widget></item>
+       <item><widget class="QFrame" name="frameAcciones"><layout class="QVBoxLayout"><item><widget class="QLabel" name="lblAcciones"><property name="text"><string>Acciones rápidas</string></property><property name="font"><font><pointsize>14</pointsize><bold>true</bold></font></property></widget></item><item><widget class="QPushButton" name="btnQuickNuevo"><property name="text"><string>＋ Registrar nuevo RMA</string></property></widget></item><item><widget class="QPushButton" name="btnQuickRegistro"><property name="text"><string>▤ Abrir registro</string></property></widget></item><item><widget class="QPushButton" name="btnQuickVencidos"><property name="text"><string>⚠ Revisar vencidos</string></property></widget></item></layout></widget></item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/><connections/>
+</ui>

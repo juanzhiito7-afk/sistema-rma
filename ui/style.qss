@@ -1,0 +1,224 @@
+
+QMainWindow, QWidget {
+    background-color: #071522;
+    color: #f4f8fb;
+    font-family: "Segoe UI";
+    font-size: 13px;
+}
+
+#sidebarFrame {
+    background-color: #06111c;
+    border-right: 1px solid #17354a;
+}
+
+#brandCard, #userCard {
+    background-color: #0b1d2b;
+    border: 1px solid #173b55;
+    border-radius: 12px;
+}
+
+#lblBrandSub, #lblRol, #lblSubtitle, #lblPageSubtitle,
+#lblTotalHint, #lblAbiertosHint, #lblDiagnosticoHint,
+#lblEntregaHint, #lblVencidosHint, #lblRequired {
+    color: #85a9c0;
+}
+
+#lblMenuGeneral, #lblMenuGestion {
+    color: #5f8298;
+    font-size: 11px;
+    font-weight: 700;
+    margin-top: 12px;
+    margin-left: 8px;
+}
+
+#lblAvatar, #lblRol {
+    color: #36d887;
+}
+
+#headerFrame {
+    background-color: #091b2a;
+    border-bottom: 1px solid #173b55;
+}
+
+QPushButton {
+    background-color: #123b58;
+    border: 1px solid #1e567b;
+    border-radius: 8px;
+    padding: 10px 15px;
+    color: white;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #175079;
+}
+
+QPushButton:pressed {
+    background-color: #0f3855;
+}
+
+#sidebarFrame QPushButton {
+    background: transparent;
+    border: none;
+    text-align: left;
+    padding: 12px 13px;
+    font-weight: 500;
+}
+
+#sidebarFrame QPushButton:hover {
+    background-color: #0e2a3e;
+}
+
+#sidebarFrame QPushButton:checked {
+    background-color: #147fca;
+    color: white;
+    font-weight: 700;
+}
+
+#btnHeaderNuevo, #btnGuardarRMA {
+    background-color: #078447;
+    border-color: #12a85d;
+}
+
+#btnHeaderNuevo:hover, #btnGuardarRMA:hover {
+    background-color: #0b9c56;
+}
+
+#btnSalir {
+    background-color: transparent;
+}
+
+#cardTotal, #cardAbiertos, #cardDiagnostico, #cardEntrega, #cardVencidos,
+#frameActividad, #frameAlertas, #frameAcciones,
+#sectionGeneral, #sectionCliente, #sectionProducto, #sectionTecnico,
+#filterCard, #tableCard {
+    background-color: #0b2132;
+    border: 1px solid #194764;
+    border-radius: 12px;
+}
+
+#cardTotal { border-left: 4px solid #2fa5ff; }
+#cardAbiertos { border-left: 4px solid #f2b632; }
+#cardDiagnostico { border-left: 4px solid #8b71f1; }
+#cardEntrega { border-left: 4px solid #3ad17b; }
+#cardVencidos { border-left: 4px solid #ef5b62; }
+
+#lblMetricTotal, #lblMetricAbiertos, #lblMetricDiagnostico,
+#lblMetricEntrega, #lblMetricVencidos {
+    color: #93b6cc;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+QLineEdit, QComboBox, QDateEdit, QPlainTextEdit {
+    background-color: #071b29;
+    border: 1px solid #28526d;
+    border-radius: 7px;
+    padding: 9px;
+    color: white;
+    selection-background-color: #1689df;
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QPlainTextEdit:focus {
+    border: 1px solid #2ba4f3;
+}
+
+QTableWidget {
+    background-color: #081b29;
+    alternate-background-color: #0b2537;
+    border: none;
+    gridline-color: #183b52;
+    selection-background-color: #156fae;
+    selection-color: white;
+}
+
+QHeaderView::section {
+    background-color: #0e2a3e;
+    color: #dcecf7;
+    padding: 10px;
+    border: none;
+    border-right: 1px solid #193f58;
+    font-weight: 700;
+}
+
+QListWidget {
+    background-color: #081b29;
+    border: 1px solid #183f58;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+QScrollArea {
+    border: none;
+    background: transparent;
+}
+
+QScrollBar:vertical {
+    background: #071522;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #244d67;
+    border-radius: 5px;
+    min-height: 25px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+
+#settingsCard, #logoCard {
+    background-color: #0b2132;
+    border: 1px solid #194764;
+    border-radius: 12px;
+}
+
+#lblLogoPreview {
+    background-color: #071b29;
+    border: 1px dashed #315c77;
+    border-radius: 10px;
+}
+
+
+#sectionOrder, #sectionClient, #sectionEquipment, #sectionTechnical,
+#sectionFinancial, #sectionPhotos {
+    background-color: #0b2132;
+    border: 1px solid #194764;
+    border-radius: 12px;
+}
+
+QDoubleSpinBox {
+    background-color: #071b29;
+    border: 1px solid #28526d;
+    border-radius: 7px;
+    padding: 9px;
+    color: white;
+}
+
+#txtTotalServicio, #txtSaldoPendiente {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#txtSaldoPendiente {
+    color: #43e07b;
+}
+
+#galleryCard { background-color:#0b2132; border:1px solid #194764; border-radius:10px; }
+
+QPushButton[compactAction="true"] { padding: 5px 8px; min-width: 40px; font-size: 11px; }
+QTabWidget::pane { border: 1px solid #194764; border-radius: 8px; background: #071522; }
+QTabBar::tab { background: #123b58; padding: 10px 14px; margin-right: 2px; border-top-left-radius: 6px; border-top-right-radius: 6px; }
+QTabBar::tab:selected { background: #147fca; }
+
+#pdfOptionsCard, #pdfPreviewCard, #pdfPreviewHost {
+    background-color: #0b2132;
+    border: 1px solid #194764;
+    border-radius: 10px;
+}
+#pdfPreviewHost { background-color: #d6d6d6; }
+#lblPdfActiveDesign { color: #34d8f2; }
+#listPdfDesigns { min-height: 120px; }

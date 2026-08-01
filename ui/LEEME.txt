@@ -1,0 +1,15 @@
+PAQUETE UI - SISTEMA RMA
+
+Archivos:
+- main_window.ui
+- dashboard.ui
+- nuevo_rma.ui
+- registro_rma.ui
+- clientes.ui
+- productos.ui
+- style.qss
+
+Guárdalos dentro de:
+C:\SistemaRMA\ui
+
+Puedes abrir cada archivo .ui directamente con Qt Designer.

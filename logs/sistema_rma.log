@@ -1,0 +1,11 @@
+2026-07-31 03:43:11,704 | INFO | services.rma_service | Estado de RMA 1 cambiado a En diagnóstico
+2026-07-31 03:43:27,717 | INFO | services.rma_service | Estado de RMA 1 cambiado a Enviado a proveedor
+2026-07-31 04:01:27,638 | INFO | services.rma_service | RMA creado: RMA-2026-00002 (ID 2)
+2026-07-31 04:02:06,628 | INFO | services.rma_service | Estado de RMA 2 cambiado a Enviado a proveedor
+2026-07-31 04:04:05,018 | INFO | services.rma_service | Estado de RMA 1 cambiado a Cerrado
+2026-07-31 09:43:32,239 | INFO | services.rma_service | RMA creado: RMA-2026-00003 (ID 3)
+2026-07-31 09:52:00,621 | INFO | services.rma_service | RMA creado: RMA-2026-00004 (ID 4)
+2026-07-31 09:57:20,584 | INFO | services.rma_service | RMA creado: RMA-2026-00005 (ID 5)
+2026-07-31 09:57:39,184 | INFO | services.rma_service | RMA creado: RMA-2026-00006 (ID 6)
+2026-07-31 09:59:12,032 | INFO | services.rma_service | Estado de RMA 5 cambiado a Cerrado
+2026-07-31 09:59:20,192 | INFO | services.rma_service | Estado de RMA 4 cambiado a Cerrado

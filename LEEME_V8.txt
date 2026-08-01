@@ -1,0 +1,24 @@
+SISTEMA RMA V8 — PDF A4 Y VISTA PREVIA
+
+Incluye:
+- PDF A4 vertical real con ReportLab.
+- Diseños 01 Original y 02 Clásico pulido.
+- Vista previa integrada con QtPdf cuando está disponible.
+- Botón PDF funcional en Órdenes guardadas.
+- Logo y datos del negocio.
+- Cliente, equipo, falla, trabajo, accesorios y condiciones.
+- Adelanto, total y saldo.
+- Fotografías opcionales.
+- Preferencias guardadas en SQLite.
+- PDFs guardados en C:\SistemaRMA\reports.
+
+Instalación:
+1. Cierra el sistema.
+2. Respaldar C:\SistemaRMA\rma.db.
+3. Conserva la carpeta attachments.
+4. Copia todo el contenido del ZIP en C:\SistemaRMA.
+5. Reemplaza los archivos.
+6. Ejecuta:
+   cd C:\SistemaRMA
+   .\venv\Scripts\Activate.ps1
+   py main.py

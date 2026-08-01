@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="minimumSize"><size><width>1400</width><height>850</height></size></property>
+  <property name="windowTitle"><string>Control de Garantías RMA</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="rootLayout">
+    <property name="spacing"><number>0</number></property>
+    <property name="leftMargin"><number>0</number></property>
+    <property name="topMargin"><number>0</number></property>
+    <property name="rightMargin"><number>0</number></property>
+    <property name="bottomMargin"><number>0</number></property>
+    <item>
+     <widget class="QFrame" name="sidebarFrame">
+      <property name="minimumSize"><size><width>242</width><height>0</height></size></property>
+      <property name="maximumSize"><size><width>242</width><height>16777215</height></size></property>
+      <layout class="QVBoxLayout" name="sidebarLayout">
+       <property name="leftMargin"><number>14</number></property>
+       <property name="topMargin"><number>18</number></property>
+       <property name="rightMargin"><number>14</number></property>
+       <property name="bottomMargin"><number>18</number></property>
+       <item>
+        <widget class="QFrame" name="brandCard">
+         <layout class="QHBoxLayout" name="brandLayout">
+          <item><widget class="QLabel" name="lblBrandIcon"><property name="text"><string>🖥</string></property><property name="font"><font><pointsize>26</pointsize></font></property></widget></item>
+          <item>
+           <layout class="QVBoxLayout" name="brandTextLayout">
+            <item><widget class="QLabel" name="lblBrand"><property name="text"><string>RMA CONTROL</string></property><property name="font"><font><pointsize>16</pointsize><bold>true</bold></font></property></widget></item>
+            <item><widget class="QLabel" name="lblBrandSub"><property name="text"><string>SERVICIO TÉCNICO</string></property></widget></item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item><widget class="QLabel" name="lblMenuGeneral"><property name="text"><string>GENERAL</string></property></widget></item>
+       <item><widget class="QPushButton" name="btnDashboard"><property name="text"><string>▦   Dashboard</string></property><property name="checkable"><bool>true</bool></property><property name="checked"><bool>true</bool></property></widget></item>
+       <item><widget class="QPushButton" name="btnNuevoRMA"><property name="text"><string>＋   Nuevo RMA</string></property><property name="checkable"><bool>true</bool></property></widget></item>
+       <item><widget class="QPushButton" name="btnRegistroRMA"><property name="text"><string>▤   Registro de RMA</string></property><property name="checkable"><bool>true</bool></property></widget></item>
+       <item><widget class="QPushButton" name="btnBuscarRMA"><property name="text"><string>⌕   Buscar RMA</string></property><property name="checkable"><bool>true</bool></property></widget></item>
+       <item><widget class="QPushButton" name="btnVencidas"><property name="text"><string>⚠   Garantías vencidas</string></property><property name="checkable"><bool>true</bool></property></widget></item>
+       <item><widget class="QLabel" name="lblMenuGestion"><property name="text"><string>GESTIÓN</string></property></widget></item>
+       <item><widget class="QPushButton" name="btnClientes"><property name="text"><string>♟   Clientes</string></property><property name="checkable"><bool>true</bool></property></widget></item>
+       <item><widget class="QPushButton" name="btnProductos"><property name="text"><string>▣   Productos</string></property><property name="checkable"><bool>true</bool></property></widget></item>
+       <item><widget class="QPushButton" name="btnProveedores"><property name="text"><string>⇄   Proveedores</string></property><property name="checkable"><bool>true</bool></property></widget></item>
+       <item><widget class="QPushButton" name="btnReportes"><property name="text"><string>▥   Reportes</string></property><property name="checkable"><bool>true</bool></property></widget></item>
+       <item><widget class="QPushButton" name="btnConfiguracion"><property name="text"><string>⚙   Configuración</string></property><property name="checkable"><bool>true</bool></property></widget></item>
+       <item><spacer name="sidebarSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item>
+       <item>
+        <widget class="QFrame" name="userCard">
+         <layout class="QHBoxLayout" name="userLayout">
+          <item><widget class="QLabel" name="lblAvatar"><property name="text"><string>●</string></property><property name="font"><font><pointsize>22</pointsize></font></property></widget></item>
+          <item>
+           <layout class="QVBoxLayout" name="userTextLayout">
+            <item><widget class="QLabel" name="lblUsuario"><property name="text"><string>Administrador</string></property><property name="font"><font><bold>true</bold></font></property></widget></item>
+            <item><widget class="QLabel" name="lblRol"><property name="text"><string>Sesión activa</string></property></widget></item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="contentContainer">
+      <layout class="QVBoxLayout" name="contentLayout">
+       <property name="spacing"><number>0</number></property>
+       <property name="leftMargin"><number>0</number></property>
+       <property name="topMargin"><number>0</number></property>
+       <property name="rightMargin"><number>0</number></property>
+       <property name="bottomMargin"><number>0</number></property>
+       <item>
+        <widget class="QFrame" name="headerFrame">
+         <property name="minimumSize"><size><width>0</width><height>92</height></size></property>
+         <property name="maximumSize"><size><width>16777215</width><height>92</height></size></property>
+         <layout class="QHBoxLayout" name="headerLayout">
+          <property name="leftMargin"><number>28</number></property>
+          <property name="rightMargin"><number>24</number></property>
+          <item>
+           <layout class="QVBoxLayout" name="titleLayout">
+            <item><widget class="QLabel" name="lblTitle"><property name="text"><string>CONTROL DE GARANTÍAS RMA</string></property><property name="font"><font><pointsize>20</pointsize><bold>true</bold></font></property></widget></item>
+            <item><widget class="QLabel" name="lblSubtitle"><property name="text"><string>Gestión de garantías, diagnósticos y seguimiento técnico</string></property></widget></item>
+           </layout>
+          </item>
+          <item><spacer name="headerSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+          <item><widget class="QPushButton" name="btnHeaderNuevo"><property name="text"><string>＋ Nuevo RMA</string></property></widget></item>
+          <item><widget class="QPushButton" name="btnSalir"><property name="text"><string>Salir</string></property></widget></item>
+         </layout>
+        </widget>
+       </item>
+       <item><widget class="QStackedWidget" name="stackedWidget">
+        <widget class="QWidget" name="pageDashboard"/>
+        <widget class="QWidget" name="pageNuevoRMA"/>
+        <widget class="QWidget" name="pageRegistroRMA"/>
+        <widget class="QWidget" name="pageBuscarRMA"/>
+        <widget class="QWidget" name="pageVencidas"/>
+        <widget class="QWidget" name="pageClientes"/>
+        <widget class="QWidget" name="pageProductos"/>
+        <widget class="QWidget" name="pageProveedores"/>
+        <widget class="QWidget" name="pageReportes"/>
+        <widget class="QWidget" name="pageConfiguracion"/>
+       </widget></item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/><connections/>
+</ui>

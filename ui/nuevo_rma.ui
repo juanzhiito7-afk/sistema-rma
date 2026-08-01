@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>NuevoRMAPage</class>
+ <widget class="QWidget" name="NuevoRMAPage">
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="leftMargin"><number>24</number></property>
+   <property name="topMargin"><number>18</number></property>
+   <property name="rightMargin"><number>24</number></property>
+   <property name="bottomMargin"><number>18</number></property>
+   <property name="spacing"><number>12</number></property>
+   <item>
+    <layout class="QHBoxLayout">
+     <item>
+      <layout class="QVBoxLayout">
+       <item><widget class="QLabel" name="lblPageTitle"><property name="text"><string>Nueva orden / Nuevo RMA</string></property><property name="font"><font><pointsize>18</pointsize><bold>true</bold></font></property></widget></item>
+       <item><widget class="QLabel" name="lblPageSubtitle"><property name="text"><string>Recepción completa del equipo, diagnóstico inicial y resumen financiero</string></property></widget></item>
+      </layout>
+     </item>
+     <item><spacer name="topSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+     <item><widget class="QLabel" name="lblFormStatus"><property name="text"><string>● Orden nueva</string></property></widget></item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QScrollArea" name="scrollArea">
+     <property name="widgetResizable"><bool>true</bool></property>
+     <widget class="QWidget" name="scrollAreaWidgetContents">
+      <layout class="QVBoxLayout" name="formContainer">
+       <property name="spacing"><number>12</number></property>
+
+       <item>
+        <widget class="QFrame" name="sectionOrder">
+         <layout class="QGridLayout" name="gridOrder">
+          <item row="0" column="0"><widget class="QLabel"><property name="text"><string>Código RMA</string></property></widget></item>
+          <item row="1" column="0"><widget class="QLineEdit" name="txtCodigoRMA"><property name="readOnly"><bool>true</bool></property></widget></item>
+          <item row="0" column="1"><widget class="QLabel"><property name="text"><string>Fecha de ingreso</string></property></widget></item>
+          <item row="1" column="1"><widget class="QDateEdit" name="dateIngreso"><property name="calendarPopup"><bool>true</bool></property></widget></item>
+          <item row="0" column="2"><widget class="QLabel"><property name="text"><string>Entrega estimada</string></property></widget></item>
+          <item row="1" column="2"><widget class="QDateEdit" name="dateEntregaEstimada"><property name="calendarPopup"><bool>true</bool></property></widget></item>
+          <item row="0" column="3"><widget class="QLabel"><property name="text"><string>Prioridad</string></property></widget></item>
+          <item row="1" column="3"><widget class="QComboBox" name="cmbPrioridad"><item><property name="text"><string>Baja</string></property></item><item><property name="text"><string>Media</string></property></item><item><property name="text"><string>Alta</string></property></item><item><property name="text"><string>Urgente</string></property></item></widget></item>
+         </layout>
+        </widget>
+       </item>
+
+       <item>
+        <layout class="QHBoxLayout" name="mainColumns">
+         <property name="stretch"><string>3,2</string></property>
+
+         <item>
+          <layout class="QVBoxLayout" name="leftColumn">
+
+           <item>
+            <widget class="QFrame" name="sectionClient">
+             <layout class="QVBoxLayout">
+              <item><widget class="QLabel" name="lblClientTitle"><property name="text"><string>Cliente</string></property><property name="font"><font><pointsize>14</pointsize><bold>true</bold></font></property></widget></item>
+              <item>
+               <layout class="QGridLayout" name="gridClient">
+                <item row="0" column="0"><widget class="QLabel"><property name="text"><string>Nombre / Razón social *</string></property></widget></item>
+                <item row="1" column="0"><widget class="QLineEdit" name="txtCliente"/></item>
+                <item row="0" column="1"><widget class="QLabel"><property name="text"><string>DNI / RUC</string></property></widget></item>
+                <item row="1" column="1"><widget class="QLineEdit" name="txtDocumentoCliente"/></item>
+                <item row="0" column="2"><widget class="QLabel"><property name="text"><string>Teléfono / WhatsApp</string></property></widget></item>
+                <item row="1" column="2"><widget class="QLineEdit" name="txtTelefono"/></item>
+                <item row="2" column="0" colspan="2"><widget class="QLineEdit" name="txtDireccionCliente"><property name="placeholderText"><string>Dirección</string></property></widget></item>
+                <item row="2" column="2"><widget class="QLineEdit" name="txtCorreo"><property name="placeholderText"><string>Correo electrónico</string></property></widget></item>
+               </layout>
+              </item>
+             </layout>
+            </widget>
+           </item>
+
+           <item>
+            <widget class="QFrame" name="sectionEquipment">
+             <layout class="QVBoxLayout">
+              <item><widget class="QLabel" name="lblEquipmentTitle"><property name="text"><string>Equipo / Producto</string></property><property name="font"><font><pointsize>14</pointsize><bold>true</bold></font></property></widget></item>
+              <item>
+               <layout class="QGridLayout" name="gridEquipment">
+                <item row="0" column="0"><widget class="QLabel"><property name="text"><string>Tipo de equipo *</string></property></widget></item>
+                <item row="1" column="0"><widget class="QComboBox" name="cmbTipoEquipo"/></item>
+                <item row="0" column="1"><widget class="QLabel"><property name="text"><string>Marca</string></property></widget></item>
+                <item row="1" column="1"><widget class="QLineEdit" name="txtMarca"/></item>
+                <item row="0" column="2"><widget class="QLabel"><property name="text"><string>Modelo</string></property></widget></item>
+                <item row="1" column="2"><widget class="QLineEdit" name="txtModelo"/></item>
+                <item row="0" column="3"><widget class="QLabel"><property name="text"><string>Serie / IMEI</string></property></widget></item>
+                <item row="1" column="3"><widget class="QLineEdit" name="txtSerie"/></item>
+                <item row="2" column="0"><widget class="QDateEdit" name="dateCompra"><property name="calendarPopup"><bool>true</bool></property></widget></item>
+                <item row="2" column="1"><widget class="QLineEdit" name="txtComprobante"><property name="placeholderText"><string>Boleta / Factura</string></property></widget></item>
+                <item row="2" column="2"><widget class="QLineEdit" name="txtLugarCompra"><property name="placeholderText"><string>Lugar de compra</string></property></widget></item>
+                <item row="2" column="3"><widget class="QDateEdit" name="dateVencimiento"><property name="calendarPopup"><bool>true</bool></property></widget></item>
+               </layout>
+              </item>
+             </layout>
+            </widget>
+           </item>
+
+           <item>
+            <widget class="QFrame" name="sectionTechnical">
+             <layout class="QVBoxLayout">
+              <item><widget class="QLabel" name="lblTechnicalTitle"><property name="text"><string>Recepción técnica</string></property><property name="font"><font><pointsize>14</pointsize><bold>true</bold></font></property></widget></item>
+              <item>
+               <layout class="QGridLayout" name="gridTechnical">
+                <item row="0" column="0"><widget class="QLabel"><property name="text"><string>Estado físico</string></property></widget></item>
+                <item row="1" column="0"><widget class="QComboBox" name="cmbEstadoFisico"/></item>
+                <item row="0" column="1"><widget class="QLabel"><property name="text"><string>Técnico responsable</string></property></widget></item>
+                <item row="1" column="1"><widget class="QComboBox" name="cmbTecnico"/></item>
+                <item row="2" column="0"><widget class="QLabel"><property name="text"><string>Falla reportada *</string></property></widget></item>
+                <item row="3" column="0"><widget class="QPlainTextEdit" name="txtFalla"/></item>
+                <item row="2" column="1"><widget class="QLabel"><property name="text"><string>Trabajo / reparación</string></property></widget></item>
+                <item row="3" column="1"><widget class="QPlainTextEdit" name="txtTrabajo"/></item>
+                <item row="4" column="0"><widget class="QLabel"><property name="text"><string>Accesorios entregados</string></property></widget></item>
+                <item row="5" column="0" colspan="2"><widget class="QPlainTextEdit" name="txtAccesorios"/></item>
+                                               </layout>
+              </item>
+             </layout>
+            </widget>
+           </item>
+
+          </layout>
+         </item>
+
+         <item>
+          <layout class="QVBoxLayout" name="rightColumn">
+
+           <item>
+            <widget class="QFrame" name="sectionFinancial">
+             <layout class="QVBoxLayout">
+              <item><widget class="QLabel" name="lblFinancialTitle"><property name="text"><string>Resumen financiero</string></property><property name="font"><font><pointsize>14</pointsize><bold>true</bold></font></property></widget></item>
+              <item>
+               <layout class="QFormLayout" name="financialForm">
+                <item row="0" column="0"><widget class="QLabel"><property name="text"><string>Forma de pago</string></property></widget></item>
+                <item row="0" column="1"><widget class="QComboBox" name="cmbFormaPago"><item><property name="text"><string>Efectivo</string></property></item><item><property name="text"><string>Yape</string></property></item><item><property name="text"><string>Plin</string></property></item><item><property name="text"><string>Transferencia</string></property></item><item><property name="text"><string>Tarjeta</string></property></item><item><property name="text"><string>Crédito</string></property></item></widget></item>
+                <item row="1" column="0"><widget class="QLabel"><property name="text"><string>Cotización</string></property></widget></item>
+                <item row="1" column="1"><widget class="QDoubleSpinBox" name="spinCotizacion"><property name="maximum"><double>999999.9900000000</double></property><property name="prefix"><string>S/ </string></property></widget></item>
+                <item row="2" column="0"><widget class="QLabel"><property name="text"><string>Adelanto</string></property></widget></item>
+                <item row="2" column="1"><widget class="QDoubleSpinBox" name="spinAdelanto"><property name="maximum"><double>999999.9900000000</double></property><property name="prefix"><string>S/ </string></property></widget></item>
+                <item row="3" column="0"><widget class="QLabel"><property name="text"><string>Recargo %</string></property></widget></item>
+                <item row="3" column="1"><widget class="QDoubleSpinBox" name="spinRecargoPorcentaje"><property name="maximum"><double>100.0000000000</double></property><property name="suffix"><string> %</string></property></widget></item>
+                <item row="4" column="0"><widget class="QLabel"><property name="text"><string>Recargo</string></property></widget></item>
+                <item row="4" column="1"><widget class="QLineEdit" name="txtRecargoMonto"><property name="readOnly"><bool>true</bool></property></widget></item>
+                <item row="5" column="0"><widget class="QLabel"><property name="text"><string>Total servicio</string></property></widget></item>
+                <item row="5" column="1"><widget class="QLineEdit" name="txtTotalServicio"><property name="readOnly"><bool>true</bool></property></widget></item>
+                <item row="6" column="0"><widget class="QLabel"><property name="text"><string>Saldo pendiente</string></property></widget></item>
+                <item row="6" column="1"><widget class="QLineEdit" name="txtSaldoPendiente"><property name="readOnly"><bool>true</bool></property></widget></item>
+               </layout>
+              </item>
+             </layout>
+            </widget>
+           </item>
+
+           <item>
+            <widget class="QFrame" name="sectionPhotos">
+             <layout class="QVBoxLayout">
+              <item><widget class="QLabel" name="lblPhotosTitle"><property name="text"><string>Fotografías</string></property><property name="font"><font><pointsize>14</pointsize><bold>true</bold></font></property></widget></item>
+              <item><widget class="QPushButton" name="btnFotoEquipo"><property name="text"><string>Foto del equipo</string></property></widget></item>
+              <item><widget class="QLabel" name="lblFotoEquipo"><property name="text"><string>Sin seleccionar</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+              <item><widget class="QPushButton" name="btnFotoSerie"><property name="text"><string>Foto de la serie</string></property></widget></item>
+              <item><widget class="QLabel" name="lblFotoSerie"><property name="text"><string>Sin seleccionar</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+              <item><widget class="QPushButton" name="btnFotoAccesorios"><property name="text"><string>Foto de accesorios</string></property></widget></item>
+              <item><widget class="QLabel" name="lblFotoAccesorios"><property name="text"><string>Sin seleccionar</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+             </layout>
+            </widget>
+           </item>
+
+          </layout>
+         </item>
+
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="actionsLayout">
+     <item><widget class="QLabel" name="lblRequired"><property name="text"><string>* Campos obligatorios</string></property></widget></item>
+     <item><spacer name="actionsSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+     <item><widget class="QPushButton" name="btnLimpiar"><property name="text"><string>Limpiar</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnGuardarRMA"><property name="text"><string>✓ Guardar orden</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/><connections/>
+</ui>

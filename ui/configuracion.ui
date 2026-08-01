@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ConfiguracionPage</class>
+ <widget class="QWidget" name="ConfiguracionPage">
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="leftMargin"><number>20</number></property><property name="topMargin"><number>18</number></property><property name="rightMargin"><number>20</number></property><property name="bottomMargin"><number>18</number></property>
+   <item><widget class="QLabel" name="lblTitle"><property name="text"><string>Configuración del sistema</string></property><property name="font"><font><pointsize>18</pointsize><bold>true</bold></font></property></widget></item>
+   <item><widget class="QTabWidget" name="configTabs">
+    <widget class="QWidget" name="tabEmpresa"><attribute name="title"><string>Empresa</string></attribute><layout class="QGridLayout">
+     <item row="0" column="0"><widget class="QLabel"><property name="text"><string>Nombre del negocio</string></property></widget></item><item row="0" column="1"><widget class="QLineEdit" name="txtEmpresaNombre"/></item>
+     <item row="1" column="0"><widget class="QLabel"><property name="text"><string>Teléfono</string></property></widget></item><item row="1" column="1"><widget class="QLineEdit" name="txtEmpresaTelefono"/></item>
+     <item row="2" column="0"><widget class="QLabel"><property name="text"><string>WhatsApp</string></property></widget></item><item row="2" column="1"><widget class="QLineEdit" name="txtEmpresaWhatsapp"/></item>
+     <item row="3" column="0"><widget class="QLabel"><property name="text"><string>Dirección</string></property></widget></item><item row="3" column="1"><widget class="QLineEdit" name="txtEmpresaDireccion"/></item>
+     <item row="4" column="0"><widget class="QLabel"><property name="text"><string>Correo</string></property></widget></item><item row="4" column="1"><widget class="QLineEdit" name="txtEmpresaCorreo"/></item>
+     <item row="5" column="0"><widget class="QLabel"><property name="text"><string>Horario de atención</string></property></widget></item><item row="5" column="1"><widget class="QLineEdit" name="txtEmpresaHorario"><property name="placeholderText"><string>Lunes a viernes de 9 a 18 h</string></property></widget></item>
+     <item row="6" column="0"><widget class="QLabel"><property name="text"><string>Texto copia 1</string></property></widget></item><item row="6" column="1"><widget class="QLineEdit" name="txtCopia1"/></item>
+     <item row="7" column="0"><widget class="QLabel"><property name="text"><string>Texto copia 2</string></property></widget></item><item row="7" column="1"><widget class="QLineEdit" name="txtCopia2"/></item>
+     <item row="0" column="2" rowspan="6"><widget class="QFrame" name="logoCard"><layout class="QVBoxLayout"><item><widget class="QLabel" name="lblLogoPreview"><property name="minimumSize"><size><width>220</width><height>180</height></size></property><property name="text"><string>Sin logo</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item><item><widget class="QPushButton" name="btnSeleccionarLogo"><property name="text"><string>Seleccionar logo</string></property></widget></item><item><widget class="QPushButton" name="btnQuitarLogo"><property name="text"><string>Quitar logo</string></property></widget></item></layout></widget></item>
+    </layout></widget>
+    <widget class="QWidget" name="tabPais"><attribute name="title"><string>País, idioma y moneda</string></attribute><layout class="QFormLayout"><item row="0" column="0"><widget class="QLabel"><property name="text"><string>País</string></property></widget></item><item row="0" column="1"><widget class="QComboBox" name="cmbPais"><item><property name="text"><string>Perú</string></property></item></widget></item><item row="1" column="0"><widget class="QLabel"><property name="text"><string>Idioma</string></property></widget></item><item row="1" column="1"><widget class="QComboBox" name="cmbIdioma"><item><property name="text"><string>Español</string></property></item></widget></item><item row="2" column="0"><widget class="QLabel"><property name="text"><string>Moneda</string></property></widget></item><item row="2" column="1"><widget class="QComboBox" name="cmbMoneda"><item><property name="text"><string>S/ - Sol peruano</string></property></item><item><property name="text"><string>USD - Dólar</string></property></item></widget></item></layout></widget>
+    <widget class="QWidget" name="tabGarantia"><attribute name="title"><string>Garantía</string></attribute><layout class="QFormLayout"><item row="0" column="0"><widget class="QLabel"><property name="text"><string>Días predeterminados</string></property></widget></item><item row="0" column="1"><widget class="QSpinBox" name="spinDiasGarantia"><property name="maximum"><number>3650</number></property><property name="value"><number>15</number></property></widget></item><item row="1" column="0"><widget class="QLabel"><property name="text"><string>Condiciones</string></property></widget></item><item row="1" column="1"><widget class="QPlainTextEdit" name="txtCondicionesGarantia"/></item></layout></widget>
+    <widget class="QWidget" name="tabPDF">
+     <attribute name="title"><string>PDF / Vista previa</string></attribute>
+     <layout class="QHBoxLayout" name="pdfMainLayout">
+      <item><widget class="QFrame" name="pdfOptionsCard">
+       <property name="minimumSize"><size><width>360</width><height>0</height></size></property>
+       <property name="maximumSize"><size><width>430</width><height>16777215</height></size></property>
+       <layout class="QVBoxLayout">
+        <item><widget class="QLabel"><property name="text"><string>Diseño del documento A4</string></property><property name="font"><font><pointsize>13</pointsize><bold>true</bold></font></property></widget></item>
+        <item><widget class="QListWidget" name="listPdfDesigns"><item><property name="text"><string>01 Original del sistema</string></property></item><item><property name="text"><string>02 Clásico pulido</string></property></item></widget></item>
+        <item><widget class="QLabel"><property name="text"><string>Título del documento</string></property></widget></item>
+        <item><widget class="QLineEdit" name="txtPdfTitulo"><property name="text"><string>CONSTANCIA DE RECEPCIÓN</string></property></widget></item>
+        <item><widget class="QLabel"><property name="text"><string>Pie de página</string></property></widget></item>
+        <item><widget class="QLineEdit" name="txtPdfPie"/></item>
+        <item><widget class="QCheckBox" name="chkPdfPhotos"><property name="text"><string>Incluir fotografías disponibles</string></property></widget></item>
+        <item><widget class="QCheckBox" name="chkPdfPrices"><property name="text"><string>Mostrar resumen financiero</string></property><property name="checked"><bool>true</bool></property></widget></item>
+        <item><widget class="QPushButton" name="btnActualizarVistaPdf"><property name="text"><string>Actualizar vista previa</string></property></widget></item>
+        <item><widget class="QPushButton" name="btnAbrirVistaPdf"><property name="text"><string>Abrir PDF de vista previa</string></property></widget></item>
+        <item><spacer name="pdfSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item>
+       </layout>
+      </widget></item>
+      <item><widget class="QFrame" name="pdfPreviewCard"><layout class="QVBoxLayout">
+       <item><widget class="QLabel" name="lblPdfActiveDesign"><property name="text"><string>Diseño activo: 02 Clásico pulido</string></property><property name="font"><font><pointsize>13</pointsize><bold>true</bold></font></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+       <item><widget class="QFrame" name="pdfPreviewHost"><property name="minimumSize"><size><width>500</width><height>520</height></size></property><layout class="QVBoxLayout"/></widget></item>
+      </layout></widget></item>
+     </layout>
+    </widget>
+    <widget class="QWidget" name="tabTickets"><attribute name="title"><string>Tickets</string></attribute><layout class="QFormLayout"><item row="0" column="0"><widget class="QLabel"><property name="text"><string>Ancho</string></property></widget></item><item row="0" column="1"><widget class="QComboBox" name="cmbTicketAncho"><item><property name="text"><string>80 mm</string></property></item><item><property name="text"><string>58 mm</string></property></item></widget></item></layout></widget>
+    <widget class="QWidget" name="tabEtiquetas"><attribute name="title"><string>Etiqueta adhesiva</string></attribute><layout class="QFormLayout"><item row="0" column="0"><widget class="QLabel"><property name="text"><string>Tamaño</string></property></widget></item><item row="0" column="1"><widget class="QComboBox" name="cmbEtiquetaTamano"><item><property name="text"><string>40 x 30 mm</string></property></item><item><property name="text"><string>50 x 30 mm</string></property></item></widget></item></layout></widget>
+    <widget class="QWidget" name="tabImpresoras"><attribute name="title"><string>Impresoras</string></attribute><layout class="QFormLayout"><item row="0" column="0"><widget class="QLabel"><property name="text"><string>Impresora principal</string></property></widget></item><item row="0" column="1"><widget class="QLineEdit" name="txtImpresoraPrincipal"/></item></layout></widget>
+    <widget class="QWidget" name="tabSeguridad"><attribute name="title"><string>Seguridad de datos</string></attribute><layout class="QVBoxLayout"><item><widget class="QCheckBox" name="chkBackupAuto"><property name="text"><string>Crear copia de seguridad automática</string></property></widget></item><item><widget class="QCheckBox" name="chkConfirmarAnular"><property name="text"><string>Solicitar confirmación al anular órdenes</string></property><property name="checked"><bool>true</bool></property></widget></item></layout></widget>
+    <widget class="QWidget" name="tabMovil"><attribute name="title"><string>Móvil</string></attribute><layout class="QFormLayout"><item row="0" column="0"><widget class="QLabel"><property name="text"><string>WhatsApp predeterminado</string></property></widget></item><item row="0" column="1"><widget class="QLineEdit" name="txtWhatsappDefault"/></item></layout></widget>
+    <widget class="QWidget" name="tabRed"><attribute name="title"><string>Red local</string></attribute><layout class="QVBoxLayout"><item><widget class="QCheckBox" name="chkRedLocal"><property name="text"><string>Permitir acceso desde la red local</string></property></widget></item></layout></widget>
+    <widget class="QWidget" name="tabPantalla"><attribute name="title"><string>Pantalla</string></attribute><layout class="QFormLayout"><item row="0" column="0"><widget class="QLabel"><property name="text"><string>Tema</string></property></widget></item><item row="0" column="1"><widget class="QComboBox" name="cmbTema"><item><property name="text"><string>Oscuro</string></property></item><item><property name="text"><string>Claro</string></property></item></widget></item></layout></widget>
+   </widget></item>
+   <item><layout class="QHBoxLayout"><item><spacer name="spacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item><item><widget class="QPushButton" name="btnGuardarConfiguracion"><property name="text"><string>Guardar configuración</string></property></widget></item></layout></item>
+  </layout>
+ </widget><resources/><connections/>
+</ui>
